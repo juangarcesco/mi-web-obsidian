@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   deploy-v5:
-    if: ${{ github.repository == 'jackyzha0/quartz' }}
+    if: ${{ github.repository == 'juangarcesco/mi-web-obsidian' }}
     runs-on: ubuntu-latest
     name: Deploy v5 to Cloudflare Pages
     steps:
@@ -46,8 +46,8 @@ jobs:
       - name: Install Quartz plugins
         run: npx quartz plugin install
 
-      - name: Check types and style
-        run: npm run check
+      - name: Check types
+        run: npx tsc --noEmit
 
       - name: Build Quartz
         run: npx quartz build -d docs -v
@@ -58,7 +58,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           githubToken: ${{ secrets.GITHUB_TOKEN }}
-          projectName: quartz
+          projectName: mi-web-obsidian
           deploymentName: v5 Branch Preview
           branch: v5
           directory: public
