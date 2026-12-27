@@ -1,7 +1,7 @@
 name: Release
 
 # Versioning with changesets (see .changeset/README.md):
-# 1. While .changeset/*.md files are pending on main, keep a "chore: release Quartz" PR open that
+# 1. While .changeset/*.md files are pending on v5, keep a "chore: release Quartz" PR open that
 #    bumps package.json and writes CHANGELOG.md.
 # 2. When that PR is merged (no pending changesets left), tag the commit vX.Y.Z and publish a
 #    GitHub release with the CHANGELOG section. Quartz is not published to npm.
@@ -9,7 +9,7 @@ name: Release
 on:
   push:
     branches:
-      - main
+      - v5
   workflow_dispatch:
 
 concurrency: ${{ github.workflow }}-${{ github.ref }}

@@ -1,9 +1,9 @@
-name: Deploy Site
+name: Deploy v5 Preview
 
 on:
   push:
     branches:
-      - main
+      - v5
   workflow_dispatch:
 
 permissions:
@@ -16,10 +16,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy-site:
+  deploy-v5:
     if: ${{ github.repository == 'juangarcesco/mi-web-obsidian' }}
     runs-on: ubuntu-latest
-    name: Deploy to GitHub Pages
+    name: Deploy v5 to GitHub Pages
     environment:
       name: github-pages
     steps:
