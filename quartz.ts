@@ -16,14 +16,6 @@ ExternalPlugin.FolderPage({
   },
 })
 
-ExternalPlugin.Explorer({
-  sortFn: (a, b) => {
-    if (a.isFolder && !b.isFolder) return -1
-    if (!a.isFolder && b.isFolder) return 1
-
-    return naturalNameCompare(a.displayName ?? "", b.displayName ?? "")
-  },
-})
 
 const config = await loadQuartzConfig()
 export default config
