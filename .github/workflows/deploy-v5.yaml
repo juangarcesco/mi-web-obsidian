@@ -57,7 +57,7 @@ jobs:
         run: npx tsc --noEmit
 
       - name: Build Quartz
-        run: npx quartz build -d docs -v
+        run: npx quartz build -d content -v
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
