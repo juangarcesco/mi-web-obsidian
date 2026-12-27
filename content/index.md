@@ -4,10 +4,10 @@
 
 > [!tip]- Lecciones del Nivel 1 (48 unidades)
 > **Módulo 1: Presentaciones, Origen y Familia**
-> - [x] [[L1-C1. Presentarse]]
-> - [x] [[L1-C2. Vocabulario Países]]
-> - [x] [[L1-C3. Hablando de ti mismo]]
-> - [x] [[L1-C4. Vocabulario Familia y mascotas]]
+> - [ ] [[L1-C1. Presentarse]]
+> - [ ] [[L1-C2. Vocabulario Países]]
+> - [ ] [[L1-C3. Hablando de ti mismo]]
+> - [ ] [[L1-C4. Vocabulario Familia y mascotas]]
 > 
 > **Módulo 2: Posesiones y Objetos Cotidianos**
 > - [ ] [[L1-C5. Cosas que tienes]]
@@ -19,7 +19,7 @@
 > - [ ] [[L1-C9. Vocabulario Trabajo]]
 > - [ ] [[L1-C10. Hablando de tu trabajo]]
 > - [ ] [[L1-C11. Decir la hora]]
-> - [x] [[L1-C12. Vocabulario Rutinas diarias]]
+> - [ ] [[L1-C12. Vocabulario Rutinas diarias]]
 > - [ ] [[L1-C13. Describiendo tu día con presente simple]]
 > - [ ] [[L1-C14. Describiendo tu semana]]
 > 
@@ -350,7 +350,7 @@
 > Lecciones de Business English Level 1 (47 unidades organizadas por temática)
 > 
 > **Módulo 1: Primeros Contactos y el Entorno Laboral**
-> - [x] [[BE-L1-C1. Conocer a nuevos colegas]]
+> - [ ] [[BE-L1-C1. Conocer a nuevos colegas]]
 > - [ ] [[BE-L1-C2. Actividades diarias en el trabajo]]
 > - [ ] [[BE-L1-C3. Vocabulario]]
 > - [ ] [[BE-L1-C4. Negocios alrededor del mundo]]
@@ -487,7 +487,7 @@
 > Lecciones de Modismos y Expresiones Idiomáticas (54 unidades organizadas por temática)
 > 
 > **Módulo 1: Personas, Carácter y Valoraciones**
-> - [x] [[ID-C1. Edad]]
+> - [ ] [[ID-C1. Edad]]
 > - [ ] [[ID-C2. Amigos y familia]]
 > - [ ] [[ID-C3. Apariencia y origen]]
 > - [ ] [[ID-C4. Rasgos de personalidad]]
@@ -563,7 +563,7 @@
 > Lecciones de Construcción de Vocabulario (78 unidades organizadas por temática)
 > 
 > **Módulo 1: Datos Básicos y Comunicación**
-> - [x] [[VB-C1. Países y nacionalidades]]
+> - [ ] [[VB-C1. Países y nacionalidades]]
 > - [ ] [[VB-C2. Números]]
 > - [ ] [[VB-C3. Expresiones de tiempo]]
 > - [ ] [[VB-C4. Rutinas diarias]]
@@ -745,7 +745,7 @@
 > Lecciones de Inglés Cotidiano (96 unidades organizadas por temática)
 > 
 > **Módulo 1: Interacción Básica y Social**
-> - [x] [[EE-C1. Saludos]]
+> - [ ] [[EE-C1. Saludos]]
 > - [ ] [[EE-C2. Hacer presentaciones]]
 > - [ ] [[EE-C3. Muletillas de conversación]]
 > - [ ] [[EE-C4. Decir que no entiendes]]
