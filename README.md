@@ -21,14 +21,14 @@
 
 ## Tecnologías
 
-| Tecnología | Uso |
-| --- | --- |
-| [Quartz](https://quartz.jzhao.xyz/) | Generador de sitios estáticos |
-| Node.js y npm | Entorno de desarrollo y automatización |
-| TypeScript | Implementación y pruebas del generador |
-| Markdown / Obsidian | Fuente del contenido educativo |
-| GitHub Actions | Integración continua y despliegue |
-| GitHub Pages | Publicación del sitio |
+| Tecnología                          | Uso                                    |
+| ----------------------------------- | -------------------------------------- |
+| [Quartz](https://quartz.jzhao.xyz/) | Generador de sitios estáticos          |
+| Node.js y npm                       | Entorno de desarrollo y automatización |
+| TypeScript                          | Implementación y pruebas del generador |
+| Markdown / Obsidian                 | Fuente del contenido educativo         |
+| GitHub Actions                      | Integración continua y despliegue      |
+| GitHub Pages                        | Publicación del sitio                  |
 
 ## Estructura del proyecto
 
