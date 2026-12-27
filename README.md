@@ -1,17 +1,16 @@
-# Quartz v5
+# English for Everyone
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+A simple website for learning English.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+## Development
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+```sh
+npm install
+npm run dev
+```
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## Build
 
-## Sponsors
-
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+```sh
+npx quartz build -d content
+```
