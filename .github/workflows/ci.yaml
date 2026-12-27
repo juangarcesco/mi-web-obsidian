@@ -11,13 +11,12 @@ on:
 
 jobs:
   build-and-test:
-    if: ${{ github.repository == 'jackyzha0/quartz' }}
     strategy:
       matrix:
         os: [windows-latest, macos-latest, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@v7
         with:
@@ -27,14 +26,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
-
-      - name: Cache dependencies
-        uses: actions/cache@v6
-        with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
+          cache: npm
 
       - name: Cache Quartz plugins
         uses: actions/cache@v6
@@ -44,7 +36,7 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-plugins-
 
-      - run: npm install
+      - run: npm ci
 
       - name: Install Quartz plugins
         run: npx quartz plugin install
@@ -55,12 +47,5 @@ jobs:
       - name: Test
         run: npm test
 
-      - name: Ensure Quartz builds, check bundle info
-        run: npx quartz build --bundleInfo -d docs
-
-      - name: Check for a changeset
-        if: ${{ github.event_name == 'pull_request' && matrix.os == 'ubuntu-latest' }}
-        # Non-blocking: docs-only or internal changes don't need one.
-        run: |
-          npx changeset status --since=origin/v5 >/dev/null 2>&1 \
-            || echo "::warning::No changeset in this PR. If it changes how Quartz behaves, run 'npx changeset' (see .changeset/README.md)."
+      - name: Ensure site builds, check bundle info
+        run: npx quartz build --bundleInfo -d content

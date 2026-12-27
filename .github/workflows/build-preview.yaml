@@ -18,14 +18,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
-
-      - name: Cache dependencies
-        uses: actions/cache@v6
-        with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
+          cache: npm
 
       - name: Cache Quartz plugins
         uses: actions/cache@v6
@@ -35,13 +28,13 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-plugins-
 
-      - run: npm install
+      - run: npm ci
 
       - name: Install Quartz plugins
         run: npx quartz plugin install
 
-      - name: Check types
-        run: npx tsc --noEmit
+      - name: Check types and style
+        run: npm run check
 
       - name: Build Quartz
         run: npx quartz build -d content -v
