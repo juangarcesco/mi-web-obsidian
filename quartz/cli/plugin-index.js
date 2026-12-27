@@ -165,10 +165,17 @@ export function renderPluginIndex(entries, { warn = () => {} } = {}) {
   }
   const unique = (n) => (nameCount.get(n) ?? 0) === 1
 
+  const typeCount = new Map()
+  for (const { types } of entries.values()) {
+    for (const n of types) typeCount.set(n, (typeCount.get(n) ?? 0) + 1)
+  }
+  const uniqueType = (n) => (typeCount.get(n) ?? 0) === 1
+
   const lines = [`import { componentRegistry } from "../../quartz/components/registry"`, ""]
   for (const { types, importPath } of entries.values()) {
-    if (types.length > 0)
-      lines.push(`export type { ${types.join(", ")} } from ${jsString(importPath)}`)
+    const uniqueTypes = types.filter(uniqueType)
+    if (uniqueTypes.length > 0)
+      lines.push(`export type { ${uniqueTypes.join(", ")} } from ${jsString(importPath)}`)
   }
   for (const { passthrough, importPath } of entries.values()) {
     const names = passthrough.filter(unique)

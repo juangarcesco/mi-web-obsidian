@@ -149,6 +149,34 @@ describe("plugin index", () => {
     )
   })
 
+  test("duplicate exported type names are emitted only once", () => {
+    const source = renderPluginIndex(
+      new Map([
+        [
+          "first",
+          {
+            overridable: [],
+            passthrough: [],
+            types: ["SortDirection"],
+            importPath: "@example/first",
+            registryKey: "@example/first",
+          },
+        ],
+        [
+          "second",
+          {
+            overridable: [],
+            passthrough: [],
+            types: ["SortDirection"],
+            importPath: "@example/second",
+            registryKey: "@example/second",
+          },
+        ],
+      ]),
+    )
+    assert.doesNotMatch(source, /export type \{ SortDirection \}/)
+  })
+
   test("plain values and unknown declarations are not wrapped", () => {
     assert.strictEqual(isOverridableExport("x", "declare const x: number;"), false)
     assert.strictEqual(
